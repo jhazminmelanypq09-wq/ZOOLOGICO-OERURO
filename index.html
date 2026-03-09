@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> zoologico de oruro </title>
+<style>
+body{
+    margin:0;
+    background-color:darkred;
+    text-align:center;
+}
+
+/* ENCABEZADO */
+.encabezado{
+    background-color:red;
+    padding:40px;
+    position:relative;
+    color:white;
+    font-family:Georgia;
+}
+
+.escudo-izq {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    width: 100px;
+}
+
+.escudo-der {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    width: 100px;
+}
+
+/* BOTONES VISUALES */
+.menu{
+    background-color:black;
+    padding:15px;
+}
+
+.menu a{
+    text-decoration:none;
+}
+
+.boton{
+    display:inline-block;
+    background-color:red;
+    color:white;
+    padding:10px 25px;
+    margin:10px;
+    border-radius:8px;
+    font-weight:bold;
+    font-family:Georgia;
+    cursor:pointer;
+}
+
+.boton:hover{
+    background-color:gold;
+    color:black;
+}
+
+.seccion{
+    padding:60px;
+    color:white;
+}
+.historia-texto{
+       background-color:white;
+       color:black;
+       padding:20px;
+       border-radius:10px;
+       text-alingn:justify;
+}
+/* FORMULARIO */
+.formulario{
+    background-color:white;
+    color:black;
+    width:60%;
+    margin:auto;
+    padding:30px;
+    border-radius:15px;
+    text-align:left;
+}
+
+.formulario input,
+.formulario textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border-radius:8px;
+    border:1px solid gray;
+    font-size:16px;
+}
+
+.boton-enviar{
+    background-color:green;
+    color:white;
+    padding:12px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.boton-enviar:hover{
+    background-color:darkgreen;
+}
+
+.boton-whatsapp{
+    background-color:#25D366;
+    color:white;
+    padding:12px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.boton-whatsapp:hover{
+    background-color:#128C7E;
+}
+</style>
+</head>
+
+<body>
+
+<div class="encabezado">
+    <img src="proteger-a-los-animales.jpg" class="escudo-izq">
+    <img src="images.jpg" class="escudo-der">
+    <h1>Zoologico de Oruro </h1>
+</div>
+
+<!-- MENÚ SOLO VISUAL -->
+<div class="menu">
+    <a href="#inicio"><div class="boton">INICIO</div></a>
+    <a href="#historia"><div class="boton">HISTORIA</div></a>
+    <a href="#imagen"><div class="boton">IMAGEN</div></a>
+    <a href="#mapa"><div class="boton">MAPA</div></a>
+    <a href="#contacto"><div class="boton">CONTACTO</div></a>
+</div>
+
+<!-- SECCIÓN INICIO -->
+<div id="inicio" class="seccion">
+    <h2>Inicio</h2>
+    <p>los animales son hermosos</p>
+    <img src="ZOOLÓGICO_large.jpg" width="800">
+</div>
+
+<!-- SECCIÓN HISTORIA -->
+<div id="historia" class="seccion">
+    <h2>Historia</h2>
+    <p class="historia-texto"style="font-size:20px;">El Bioparque Municipal Andino de Oruro, antes conocido como Zoológico Municipal de Oruro, fue creado en 1962 por el Gobierno Municipal de Oruro con el objetivo de ofrecer un lugar de recreación, educación ambiental y conservación de animales, especialmente de la región andina. Con el paso de los años se convirtió en uno de los primeros zoológicos importantes de Bolivia y fue muy visitado por estudiantes, familias y turistas. En sus instalaciones se alojaron diversas especies de animales, principalmente fauna andina como llamas, alpacas, vicuñas, cóndores, pumas, zorros y varias aves y reptiles. Durante muchos años el zoológico cumplió una función educativa, permitiendo que la población conozca más sobre la fauna del altiplano.
+
+Sin embargo, desde finales del siglo XX comenzaron a surgir críticas por las condiciones en que vivían algunos animales, debido a problemas como falta de presupuesto, jaulas pequeñas y dificultades en el mantenimiento. Estas preocupaciones motivaron a las autoridades a replantear el funcionamiento del lugar. Con el tiempo se impulsaron proyectos para mejorar la atención de los animales y orientar el espacio hacia la conservación. Finalmente, en años recientes el zoológico fue transformado en el Bioparque Municipal Andino de Oruro, con un enfoque más centrado en el rescate, cuidado y protección de fauna silvestre, así como en la educación ambiental para la población. Actualmente el bioparque busca preservar especies andinas y generar conciencia sobre la importancia de proteger la biodiversidad de Bolivia.</p>
+</div>
+<!--SECCION IMAGEN -->
+<div id="imagen" class="seccion">
+   <h2>Video de Oruro</h2>
+
+ <video width="800"controls>
+    <source src="Bolivia---- Oruro... Zoológico de Oruro...mp4" type="video/mp4">
+    Tu navegador no soporta el video.
+   </video>
+</div>
+
+  <!-- SECCIÓN MAPA -->
+<div id="mapa" class="seccion">
+     <h2>Mapa de Oruro</h2>
+     <h2>Ubicacion de la plaza </h2>
+     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d237.1865119854013!2d-67.12309047949026!3d-17.979472452030393!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x93e2b0eb67b092bd%3A0xa40c21e575489880!2sBioparque%20Municipal%20Andino%20de%20Oruro!5e0!3m2!1ses!2sbo!4v1773066930631!5m2!1ses!2sbo" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+   </div>
+</html>
+</html>
